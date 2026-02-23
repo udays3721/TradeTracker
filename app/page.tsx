@@ -1,3 +1,4 @@
+/* old default code from create-next-app, feel free to delete and replace with your own code :)
 import Image from "next/image";
 
 export default function Home() {
@@ -62,4 +63,10 @@ export default function Home() {
       </main>
     </div>
   );
+}
+*/
+import Dashboard from '@/components/Dashboard'
+
+export default function Home() {
+  return <Dashboard />
 }
